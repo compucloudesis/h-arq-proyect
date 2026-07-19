@@ -51,3 +51,11 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+
+# ─── DOCUMENTACIÓN, ARCHIVOS LEGADOS Y NO NECESARIOS PARA EL DESPLIEGUE ───
+usuarios_DEMO.md
+guidelines/
+database/legacy/
+apps/backend/data/db.json
+apps/frontend/src/imports/pasted_text/
+

@@ -1,0 +1,52 @@
+steps:
+  # 1. Compilar imagen de Docker de la API
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '-t'
+      - '$_LOCATION-docker.pkg.dev/$PROJECT_ID/$_REPOSITORY/$_IMAGE_NAME:$COMMIT_SHA'
+      - '-t'
+      - '$_LOCATION-docker.pkg.dev/$PROJECT_ID/$_REPOSITORY/$_IMAGE_NAME:latest'
+      - 'apps/backend'
+
+  # 2. Subir imagen a Artifact Registry
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'push'
+      - '$_LOCATION-docker.pkg.dev/$PROJECT_ID/$_REPOSITORY/$_IMAGE_NAME:$COMMIT_SHA'
+
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'push'
+      - '$_LOCATION-docker.pkg.dev/$PROJECT_ID/$_REPOSITORY/$_IMAGE_NAME:latest'
+
+  # 3. Desplegar en Cloud Run
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: gcloud
+    args:
+      - 'run'
+      - 'deploy'
+      - '$_IMAGE_NAME'
+      - '--image=$_LOCATION-docker.pkg.dev/$PROJECT_ID/$_REPOSITORY/$_IMAGE_NAME:$COMMIT_SHA'
+      - '--region=$_LOCATION'
+      - '--platform=managed'
+      - '--allow-unauthenticated'
+      - '--add-cloudsql-instances=$_CONNECTION_NAME'
+      - '--update-env-vars=DB_HOST=/cloudsql/$_CONNECTION_NAME,DB_NAME=$_DB_NAME,DB_USER=$_DB_USER,DB_PASSWORD=$_DB_PASSWORD,HOTEL_TENANT_CODE=$_TENANT_CODE'
+
+images:
+  - '$_LOCATION-docker.pkg.dev/$PROJECT_ID/$_REPOSITORY/$_IMAGE_NAME:$COMMIT_SHA'
+  - '$_LOCATION-docker.pkg.dev/$PROJECT_ID/$_REPOSITORY/$_IMAGE_NAME:latest'
+
+substitutions:
+  _LOCATION: 'us-central1'
+  _REPOSITORY: 'hotel-saas'
+  _IMAGE_NAME: 'hotel-saas-backend'
+  _CONNECTION_NAME: 'h-arq-flv:us-central1:TU_INSTANCIA_SQL' # Ejemplo de conexión Cloud SQL
+  _DB_NAME: 'hotel_saas_mvp_prod'
+  _DB_USER: 'postgres'
+  _DB_PASSWORD: 'TU_PASSWORD_DB'
+  _TENANT_CODE: 'HOTEL-DEMO'
+
+options:
+  logging: CLOUD_LOGGING_ONLY

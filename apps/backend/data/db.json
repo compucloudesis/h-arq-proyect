@@ -1,0 +1,265 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Maria",
+      "lastName": "Gonzalez",
+      "dni": "87654321",
+      "phone": "+51 999 123 456",
+      "email": "maria@example.com",
+      "role": "cliente",
+      "status": "activo",
+      "createdAt": "2026-07-09T00:00:00.000Z",
+      "passwordSalt": "00ec4fe5357d2aad2ff41fa74f3515cf",
+      "passwordHash": "61c875b97a70a0c32470fb126c9c45aad6b4d3cf917d1476a9dea97f21c36c635442cdc04944fd99754a3433cccb3409078ac8b8d66a9aa6f152ba0681f1c05b"
+    },
+    {
+      "id": 2,
+      "name": "Roberto",
+      "lastName": "Mamani",
+      "dni": "12345678",
+      "phone": "+51 952 111 222",
+      "email": "admin@premier.pe",
+      "role": "admin",
+      "status": "activo",
+      "createdAt": "2026-07-09T00:00:00.000Z",
+      "passwordSalt": "989075d756717558b913af6fa5657646",
+      "passwordHash": "baeaefcf5dcca3b26d31aed0c65c0165080b668901b02748356215342c104c075ece75540a9541ebbd3ff798f379a07644e616046a6483a086a570836e953835"
+    },
+    {
+      "id": 3,
+      "name": "Lucia",
+      "lastName": "Torres",
+      "dni": "23456789",
+      "phone": "+51 953 333 444",
+      "email": "recepcion@premier.pe",
+      "role": "recepcionista",
+      "status": "activo",
+      "createdAt": "2026-07-09T00:00:00.000Z",
+      "passwordSalt": "61fa11f5f420289da0bb9eecf48dc5a8",
+      "passwordHash": "e90871dd51897cbc0137d09ef803a0252dc4645647d8fbf64d8e8055e90e1a76a06a2945f4c7eb70529d44d975d7663b91066a62cb095088abd9f5ffadf6be3f"
+    },
+    {
+      "id": 4,
+      "name": "Rodrigo",
+      "lastName": "Nina",
+      "dni": "77777777",
+      "phone": "999999999",
+      "email": "ninarodrigo7@gmail.com",
+      "role": "cliente",
+      "status": "activo",
+      "createdAt": "2026-07-09T19:40:05.447Z",
+      "passwordSalt": "f0475c22a432aaee502c1395303b3b86",
+      "passwordHash": "4a165af97bb558328ff8fad2f8644b6900b2d91bd05c63c13a56acbcb263134e7e6e9afa03ea17c9fd2631ce9f281e7a68561223a33f172411ee95612a7d1a30"
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "number": 101,
+      "name": "Habitacion Individual",
+      "type": "individual",
+      "capacity": 1,
+      "price": 90,
+      "floor": 1,
+      "status": "disponible",
+      "amenities": [
+        "wifi",
+        "tv",
+        "bath",
+        "ac"
+      ],
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&h=400&fit=crop&auto=format",
+      "description": "Habitacion acogedora para el viajero solitario."
+    },
+    {
+      "id": 2,
+      "number": 102,
+      "name": "Habitacion Individual Plus",
+      "type": "individual",
+      "capacity": 1,
+      "price": 100,
+      "floor": 1,
+      "status": "disponible",
+      "amenities": [
+        "wifi",
+        "tv",
+        "bath",
+        "ac"
+      ],
+      "image": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=600&h=400&fit=crop&auto=format",
+      "description": "Individual con vistas a la ciudad y escritorio amplio."
+    },
+    {
+      "id": 3,
+      "number": 201,
+      "name": "Habitacion Doble",
+      "type": "doble",
+      "capacity": 2,
+      "price": 140,
+      "floor": 2,
+      "status": "ocupada",
+      "amenities": [
+        "wifi",
+        "tv",
+        "bath",
+        "ac"
+      ],
+      "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600&h=400&fit=crop&auto=format",
+      "description": "Dos camas individuales, perfecta para companeros de viaje."
+    },
+    {
+      "id": 4,
+      "number": 202,
+      "name": "Habitacion Matrimonial",
+      "type": "matrimonial",
+      "capacity": 2,
+      "price": 170,
+      "floor": 2,
+      "status": "reservada",
+      "amenities": [
+        "wifi",
+        "tv",
+        "bath",
+        "ac",
+        "kitchen"
+      ],
+      "image": "https://images.unsplash.com/photo-1505693314120-0d443867891c?w=600&h=400&fit=crop&auto=format",
+      "description": "Cama king size con cocina equipada."
+    },
+    {
+      "id": 5,
+      "number": 301,
+      "name": "Suite Familiar",
+      "type": "familiar",
+      "capacity": 4,
+      "price": 280,
+      "floor": 3,
+      "status": "disponible",
+      "amenities": [
+        "wifi",
+        "tv",
+        "bath",
+        "ac",
+        "kitchen",
+        "parking"
+      ],
+      "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600&h=400&fit=crop&auto=format",
+      "description": "Amplia suite con sala de estar y cocina completa."
+    },
+    {
+      "id": 6,
+      "number": 401,
+      "name": "Suite Premium",
+      "type": "suite",
+      "capacity": 2,
+      "price": 420,
+      "floor": 4,
+      "status": "mantenimiento",
+      "amenities": [
+        "wifi",
+        "tv",
+        "bath",
+        "ac",
+        "kitchen",
+        "parking"
+      ],
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&h=400&fit=crop&auto=format",
+      "description": "Suite de lujo con jacuzzi y terraza panoramica."
+    }
+  ],
+  "guests": [
+    {
+      "id": 1,
+      "name": "Maria Gonzalez",
+      "dni": "87654321",
+      "email": "maria@example.com",
+      "phone": "+51 999 123 456",
+      "nationality": "Peruana",
+      "status": "activo",
+      "createdAt": "2024-03-10T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Carlos Rodriguez",
+      "dni": "76543210",
+      "email": "carlos@example.com",
+      "phone": "+51 988 234 567",
+      "nationality": "Peruano",
+      "status": "activo",
+      "createdAt": "2024-06-22T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Rodrigo Nina",
+      "dni": "77777777",
+      "email": "ninarodrigo7@gmail.com",
+      "phone": "999999999",
+      "nationality": "Peruana",
+      "status": "activo",
+      "createdAt": "2026-07-09T19:40:05.447Z"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "name": "Roberto Mamani",
+      "role": "Administrador",
+      "email": "roberto@premier.pe",
+      "phone": "+51 952 111 222",
+      "status": "activo",
+      "createdAt": "2023-01-15T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Lucia Torres",
+      "role": "Recepcionista",
+      "email": "lucia@premier.pe",
+      "phone": "+51 953 333 444",
+      "status": "activo",
+      "createdAt": "2023-03-20T00:00:00.000Z"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "PRE-2026-001",
+      "guestId": 1,
+      "guest": "Maria Gonzalez",
+      "roomId": 4,
+      "room": "Habitacion Matrimonial 202",
+      "checkIn": "2026-07-10",
+      "checkOut": "2026-07-13",
+      "nights": 3,
+      "guests": 2,
+      "total": 602,
+      "status": "confirmada",
+      "createdAt": "2026-07-09T00:00:00.000Z"
+    },
+    {
+      "id": "PRE-2026-002",
+      "guestId": 2,
+      "guest": "Carlos Rodriguez",
+      "roomId": 3,
+      "room": "Habitacion Doble 201",
+      "checkIn": "2026-07-12",
+      "checkOut": "2026-07-14",
+      "nights": 2,
+      "guests": 2,
+      "total": 331,
+      "status": "pendiente",
+      "createdAt": "2026-07-09T00:00:00.000Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "PAG-2026-001",
+      "reservationId": "PRE-2026-001",
+      "guest": "Maria Gonzalez",
+      "amount": 602,
+      "method": "Visa ****4321",
+      "status": "completado",
+      "date": "2026-07-09"
+    }
+  ],
+  "contacts": []
+}

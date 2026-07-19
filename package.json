@@ -1,0 +1,11 @@
+{
+  "name": "hotel-saas-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:frontend": "pnpm --filter hotel-saas-frontend dev",
+    "dev:backend": "pnpm --filter hotel-saas-backend dev",
+    "dev": "pnpm --filter hotel-saas-frontend --filter hotel-saas-backend --parallel dev",
+    "build": "pnpm --filter hotel-saas-frontend build"
+  }
+}

@@ -1,0 +1,53 @@
+# ─── DEPENDENCIAS Y COMPILADOS ───
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+**/.vite/
+.pnpm-store/
+
+# ─── ARCHIVOS DE CONFIGURACIÓN LOCAL / SECRETOS ───
+.env
+.env.local
+.env.*.local
+*.env
+auth_key.json
+firebase-key.json
+service-account.json
+
+# ─── LOGS Y REPORTES DE EJECUCIÓN ───
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+backend-test.log
+backend.err.log
+backend.out.log
+frontend.err.log
+frontend.out.log
+
+# ─── DIRECTORIOS Y ARCHIVOS DE IA / ASISTENTES ───
+.gemini/
+.playwright-mcp/
+.cline/
+.cursor/
+.cursorrules
+.copilotinstructions
+.aider*
+.aide/
+*copilot*
+_mcp_*/
+
+# ─── SISTEMA OPERATIVO Y VSCODE ───
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

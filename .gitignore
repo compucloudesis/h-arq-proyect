@@ -58,4 +58,8 @@ guidelines/
 database/legacy/
 apps/backend/data/db.json
 apps/frontend/src/imports/pasted_text/
+docs/
+database/README.md
+ATTRIBUTIONS.md
+
 
